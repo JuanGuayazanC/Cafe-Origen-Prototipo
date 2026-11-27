@@ -1,0 +1,26 @@
+[
+  {
+    "id": "PED-001",
+    "productor_id": "PRO-001",
+    "medio": "correo",
+    "producto": "Café pergamino",
+    "cantidad": 500,
+    "fecha_entrega": "2026-12-10T08:00"
+  },
+  {
+    "id": "PED-002",
+    "productor_id": "PRO-002",
+    "medio": "whatsapp",
+    "producto": "Café pergamino",
+    "cantidad": 300,
+    "fecha_entrega": "2026-11-27T14:00"
+  },
+  {
+    "id": "PED-003",
+    "productor_id": "PRO-003",
+    "medio": "portal",
+    "producto": "Café verde",
+    "cantidad": 200,
+    "fecha_entrega": "2026-12-15T08:00"
+  }
+]
